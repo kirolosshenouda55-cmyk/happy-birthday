@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday mariomty!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffecd2, #fcb69f);
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: #ff6b6b;
+            color: white;
+            padding: 50px 20px;
+            font-size: 2em;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        .message {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+ 	.message2 {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+
+         	button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border: none;
+            border-radius: 4px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+
+       
+        /* Confetti animation */
+        .confetti {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .confetti-piece {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #ff6b6b;
+            animation: fall 3s linear infinite;
+        }
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="confetti" id="confetti"></div>
+    <header>
+        <h1>🎉 Happy Birthday mariomaaa! 🎉</h1>
+    </header>
+    <div class="container">
+
+        <p class="message">مستني السنه الي جايه اعيد عليكي يا مريوم بس مش هقولك مريوم عادي هبقا لازم اقولك دكتور مريوم علشان هتبقي دكتوره وتتكبري علينا وكده😔 المهم عايز اقولك قد ايه انتي فعلا حد مريح في الحياه حد كده المعامله معاه مش محتاجه مكلفات مش محتاجه احاسب على كلامي اوي وانا بكلمك حد بعرف اتعامل بتلقائيه وعارف انه هيفهمني حد بيخليني وانا بحكي مش خايف احكي حاجه اتفهم غلط او اي حاجه حتى لو حصلت وفهمتي غلط بتقولي وبنتناقش ودي حاجه مش عند حد بجد محدش عنده عقلك ولا دماغك انتي فعلا فعلا دماغك كبيره وذكيه اوي اوي عايز اشكرك بجد انك خلتيني عندي حد اعرف اكون انا معاه منغير تكليف وعايز اشكرك على كل ريكورد بتعمليه ليا وبتقولي جواه (صوتي غريب اوي ووحش بس مش مشكله انت كيرلس عادي ) بجد الحاجات دي عندي بالدنيا بجدد كل مره بتحسسيني اني مميز فعلا بتبقا حاجه بالدنيا بالنزبالي بحب احس اني مميز وانتي مفشلتيش تحسسيني بده شكرا ليكي انك بتحسسيني ان اي حاجه بعملها ليكي هي حاجه حلوه اوي ومجهود وانا ممكن اكون معملتش حاجه شكرا ليكي انك بتحسسيني اني حد شاطر في كل حاجه شكرا ليكي بجد الى كل حاجه ♥</p>
+
+	            </div>
+<button onclick="window.location.href='file:///C:/Users/Kirolos/Desktop/birthday/11.html'">Next</button>
+    <footer>
+        <p>Made with love by kirolos</p>
+    </footer>
+
+    <script>
+        // Simple confetti script
+        function createConfetti() {
+            const confetti = document.getElementById('confetti');
+            for (let i = 0; i < 50; i++) {
+                const piece = document.createElement('div');
+                piece.className = 'confetti-piece';
+                piece.style.left = Math.random() * 100 + '%';
+                piece.style.animationDelay = Math.random() * 3 + 's';
+                confetti.appendChild(piece);
+            }
+        }
+        createConfetti();
+    </script>
+ 
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday mariomty!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffecd2, #fcb69f);
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: #ff6b6b;
+            color: white;
+            padding: 50px 20px;
+            font-size: 2em;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        .message {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+ 	.message2 {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+
+         	button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border: none;
+            border-radius: 4px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+
+       
+        /* Confetti animation */
+        .confetti {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .confetti-piece {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #ff6b6b;
+            animation: fall 3s linear infinite;
+        }
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="confetti" id="confetti"></div>
+    <header>
+        <h1>🎉 Happy Birthday mariomaaa! 🎉</h1>
+    </header>
+    <div class="container">
+	<h2>عارفه ايه اكتر ٣ كلمات مش بحبهم؟ </h2>
+        <p class="message">
+فكك و خلاص و عادي 
+علشان لما بتقوليهم مبيبقاش ولا فكك ولا خلاص ولا عاديييييي ويلاهوي لو جمعتي ال٣ في جمله واحدهه ده ساعتها ببقا هموت وامسكك كده اخدك قلمين على وشكك بس للاسف مينفعش علشان مش هقدر الصراحه اضربك 😔🫵 طلب بسيط لما يبقا هو مش عادي ومش فكك ومش خلاص متقوليشش كده اتكلم والله والله والله انا بحب اسمعك وانتي بتصيحي لا بزهق ولا بتقرف ولا اي حاجه صيحي كتيير صياحك طربب يا مريم (مش قصدي الي هو بتبسط على صياحك قصدي الي هو بتبسط انك مختاراني انا تصيحي ليا ) ومش عايز جمله اصل لو قولت مش هتفهمنيي لا هفهممكك ولو انتي مش فاهمه نفسك هفهمك و لو مفهمتكيش على الاقل اتكلمتي وهتلاقي نفسك رتبتي حاجات كانت متبعتره والدنيا بدات تظبط بالله عليكي مش عايز اسمع عادي وخلاص وفكك و الشغل دههه ما هو مش عدل يعني ان نكون سوا في الفرحه ومنبقاش سوه في الحزن وبالزات انك معايا وانا مخنوق ليه مش عايزاني معاكي وانتي مخنوقه 🤨🤨و لا بقيتي كمان بتقفلي ومش عايزاني اكلمك ولا عارف اوصلك ولا اي حاجهه عارف انك بتبقي مخنوقه اوي ومش قادره تتكلمي بس لا متقعديش لوحدك يا مريم انتي الي بتقوليلي كده متقعدش لوحدك مع دماغك لبه مبتنفزيش انتي كلامك طب ليه بتيجي على نفسك وخلاص طب ما انا موجود ومعاكي بجد ليه مصممه تبقي لوحدك!!!!</p>
+
+	            </div>
+<button onclick="window.location.href='file:///C:/Users/Kirolos/Desktop/birthday/5.html'">Next</button>
+    <footer>
+        <p>Made with love by kirolos</p>
+    </footer>
+
+    <script>
+        // Simple confetti script
+        function createConfetti() {
+            const confetti = document.getElementById('confetti');
+            for (let i = 0; i < 50; i++) {
+                const piece = document.createElement('div');
+                piece.className = 'confetti-piece';
+                piece.style.left = Math.random() * 100 + '%';
+                piece.style.animationDelay = Math.random() * 3 + 's';
+                confetti.appendChild(piece);
+            }
+        }
+        createConfetti();
+    </script>
+ 
+
+</body>
+</html>
